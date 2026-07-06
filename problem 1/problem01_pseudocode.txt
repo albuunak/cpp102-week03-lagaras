@@ -1,0 +1,7 @@
+BEGIN
+input rows
+input columns
+
+total seat ← rows * columns 
+
+output"auditorium seat count =  ", total seat

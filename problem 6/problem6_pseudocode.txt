@@ -1,0 +1,8 @@
+BEGIN
+INPUT fare
+INPUT toll fee
+INPUT fuel cost
+travel cost ← fare + toll fee + fuel cost
+
+OUTPUT "Total travel cost  = ", travel cost
+END

@@ -1,0 +1,8 @@
+flowchart TD
+    A([START]) --> B[/Input Age/]
+    B --> C {Age >= 60?}
+    C -- Yes --> D [SeniorDiscount = "Eligible"]
+    C -- No --> E [SeniorDiscount = "Not Eligible"]
+    D --> F [/Output "Senior Citizen Discount Eligibility = " + SeniorDiscount/]
+    E --> F
+    F --> G([END]) 

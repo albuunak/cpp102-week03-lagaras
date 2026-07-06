@@ -1,0 +1,15 @@
+flowchart TD
+    START([START])
+    INPUT1[/quiz average /]
+    INPUT2[/examination score /]
+    INPUT3[/project score /]
+    PROCESS[ compute semester standing  = quiz average * 0.25 + examination score * 0.45 + project score * 0.30 ]
+    OUTPUT[/ semester standing/]
+    END([END])
+
+    START --> INPUT1
+    INPUT1 --> INPUT2
+    INPUT2 --> INPUT3
+    INPUT3 --> PROCESS
+    PROCESS --> OUTPUT
+    OUTPUT --> END

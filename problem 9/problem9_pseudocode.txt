@@ -1,0 +1,7 @@
+BEGIN
+Input elevation 
+
+elevation to sea level = 0> above sea level 0< Below sea level
+
+OUTPUT "elevationr eading classification  = ", elevation
+END

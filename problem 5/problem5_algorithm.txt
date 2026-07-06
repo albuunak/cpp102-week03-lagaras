@@ -1,0 +1,10 @@
+START
+Input Price1, Quantity1 
+Input Price2, Quantity2
+Input Price3, Quantity3
+Compute Total1 = Price1 × Quantity1
+Compute Total2 = Price2 × Quantity2
+Compute Total3 = Price3 × Quantity3
+Compute TotalBill = Total1 + Total2 + Total3
+Display TotalBill
+END

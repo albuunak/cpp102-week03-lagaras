@@ -1,0 +1,5 @@
+START
+input lenght of a side
+compute perimeter  = 4 x lenght of a side
+display perimeter
+END

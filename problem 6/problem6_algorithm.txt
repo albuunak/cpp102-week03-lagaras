@@ -1,0 +1,7 @@
+START
+Input fare
+Input toll fee
+Input fuel cost
+compute travel cost = fare + toll fee + fuel cost
+display travel cost 
+END

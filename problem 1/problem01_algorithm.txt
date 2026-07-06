@@ -1,0 +1,6 @@
+START
+input number of rows
+input number of columns
+compute total seat = number of rows x number of columnns
+display total seat
+END

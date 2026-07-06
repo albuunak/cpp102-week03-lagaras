@@ -1,0 +1,7 @@
+flowchart TD
+    A([START]) --> B[/Input Seat Number/]
+    B --> C{Seat Number % 2 == 0?}
+    C -- Yes --> D[Display "Even"]
+    C -- No --> E[Display "Odd"]
+    D --> F([END])
+    E --> F

@@ -1,0 +1,9 @@
+BEGIN
+Input quiz average
+Input examination score
+Input procject score
+
+semester standing  ← (quiz average * 0.25 )+(examination score * 0.45) + (project score * 0.30)
+
+OUTPUT "semester standing computation  = ", semester standing 
+END

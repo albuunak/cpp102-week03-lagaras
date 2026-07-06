@@ -1,0 +1,5 @@
+START
+Input elevation 
+compute elevation to sea level = 0> above sea level 0< Below sea level
+display elevation
+END

@@ -1,0 +1,5 @@
+START
+Input seat number
+compute display odd or even if =2,4,6,8,10,12,14,16,18,20 odd if 1,3,5,7,9,11,13,15,17,19,21
+display odd or even
+END

@@ -1,0 +1,6 @@
+START
+input rate
+input distance
+compute fare = rate x distance 
+display fare 
+END

@@ -1,0 +1,7 @@
+BEGIN
+Input age
+
+senior discount = if 60< not eligable if 60>= eligable 
+
+OUTPUT "senior citizen discount eligibility  = ", senior discount
+END

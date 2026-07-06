@@ -1,0 +1,7 @@
+START
+Input examscore1
+Input examscore2
+Input examscore3
+Compute Average = (examscore1 + examscore2 + examscore3) / 3
+Display Average
+END

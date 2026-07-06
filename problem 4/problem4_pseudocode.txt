@@ -1,0 +1,9 @@
+BEGIN
+INPUT exam1
+INPUT exam2
+INPUT exam3
+
+Average ← (exam1 + exam2 + exam3) / 3
+
+OUTPUT "Examination Average = ", Average
+END

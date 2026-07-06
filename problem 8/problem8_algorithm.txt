@@ -1,0 +1,5 @@
+START
+Input age
+compute senior discount = if 60< not eligable if 60>= eligable 
+display senior discount 
+END

@@ -1,0 +1,6 @@
+BEGIN
+input lenght of a side 
+
+perimeter ←  4 * lenght of a side
+
+output"fence around a lot =  ", perimeter

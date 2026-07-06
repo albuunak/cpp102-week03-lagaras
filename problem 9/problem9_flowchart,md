@@ -1,0 +1,8 @@
+flowchart TD
+    A([START]) --> B[/Input Age/]
+    B --> C {elevation "input" }
+    C -- 0< --> D [elevation = "below sea level"]
+    C -- 0> --> E [elevation = " above sea level"]
+    D --> F [/Output "elevation reading classification = " + elevation/]
+    E --> F
+    F --> G([END]) 

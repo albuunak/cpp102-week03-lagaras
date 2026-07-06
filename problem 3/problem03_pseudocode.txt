@@ -1,0 +1,7 @@
+BEGIN
+input distance 
+input rate
+
+ fare ←  rate * distance
+
+output"jeepney fare computation =  ", fare 
